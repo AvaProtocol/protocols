@@ -1,5 +1,17 @@
 [
   {
+    "symbol": "UNI",
+    "address": "0xF177d86a28b520e3E396E4F3B96cd8e72D7dabd8",
+    "issuance": "bridged",
+    "issuer": "Uniswap",
+    "bridge": "Arbitrum canonical gateway",
+    "sources": [
+      "https://github.com/Uniswap/govkit/blob/main/src/types/Uniswap.sol"
+    ],
+    "verifiedAt": "2026-12-13",
+    "notes": "uniswap.robinhood.releaserUni. Uniswap's UNI docs page does not list Robinhood Chain yet."
+  },
+  {
     "symbol": "USDG",
     "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
     "issuance": "native",
@@ -9,14 +21,15 @@
       "https://docs.robinhood.com/chain/contracts/"
     ],
     "verifiedAt": "2026-12-13",
-    "notes": "Robinhood Chain's address differs from the one Paxos uses on Ethereum, Mantle and other chains (0x063C\u2026C086)."
+    "notes": "Robinhood Chain's address differs from the one Paxos uses on Ethereum, Mantle and other chains (0x063C…C086)."
   },
   {
     "symbol": "WETH",
     "address": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
     "issuance": "native",
-    "issuer": "Robinhood Chain WETH9",
+    "issuer": "Robinhood Chain L2 WETH (Arbitrum WETH gateway)",
     "sources": [
+      "https://docs.robinhood.com/chain/protocol-contracts/",
       "https://docs.robinhood.com/chain/contracts/"
     ],
     "verifiedAt": "2026-12-13",

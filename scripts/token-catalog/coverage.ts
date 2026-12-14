@@ -120,10 +120,17 @@ export const EXPLICIT_BASELINE: Readonly<Record<number, readonly BaselineAsset[]
   [Chains.UnichainMainnet]: [
     { symbol: "WETH", category: nativeWrapper },
     { symbol: "USDC", category: stablecoin },
+    { symbol: "USD₮0", category: stablecoin },
+    { symbol: "USDS", category: stablecoin },
+    { symbol: "RLUSD", category: stablecoin },
+    { symbol: "wstETH", category: liquidStaking },
+    { symbol: "weETH", category: liquidStaking },
+    { symbol: "UNI", category: defi },
   ],
   [Chains.RobinhoodMainnet]: [
     { symbol: "WETH", category: nativeWrapper },
     { symbol: "USDG", category: stablecoin },
+    { symbol: "UNI", category: defi },
   ],
   [Chains.Sepolia]: [
     { symbol: "WETH", category: nativeWrapper },

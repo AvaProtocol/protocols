@@ -1,5 +1,12 @@
 [
   {
+    "symbol": "UNI",
+    "address": "0xF177d86a28b520e3E396E4F3B96cd8e72D7dabd8",
+    "decimals": 18,
+    "name": "Uniswap",
+    "explorer": "https://robinhoodchain.blockscout.com/token/0xF177d86a28b520e3E396E4F3B96cd8e72D7dabd8"
+  },
+  {
     "symbol": "USDG",
     "address": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
     "decimals": 6,
