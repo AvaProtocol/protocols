@@ -43,6 +43,8 @@ export const CATALOG_CHAINS: readonly number[] = [
   Chains.EthereumMainnet,
   Chains.BaseMainnet,
   Chains.BnbMainnet,
+  Chains.UnichainMainnet,
+  Chains.RobinhoodMainnet,
   Chains.Sepolia,
   Chains.BaseSepolia,
 ];
@@ -51,6 +53,8 @@ export const CHAIN_LABEL: Readonly<Record<number, string>> = Object.freeze({
   [Chains.EthereumMainnet]: "Ethereum",
   [Chains.BaseMainnet]: "Base",
   [Chains.BnbMainnet]: "BNB Chain",
+  [Chains.UnichainMainnet]: "Unichain",
+  [Chains.RobinhoodMainnet]: "Robinhood Chain",
   [Chains.Sepolia]: "Sepolia",
   [Chains.BaseSepolia]: "Base Sepolia",
 });
@@ -112,6 +116,21 @@ export const EXPLICIT_BASELINE: Readonly<Record<number, readonly BaselineAsset[]
     { symbol: "wstETH", category: liquidStaking },
     { symbol: "slisBNB", category: liquidStaking },
     { symbol: "Cake", category: defi },
+  ],
+  [Chains.UnichainMainnet]: [
+    { symbol: "WETH", category: nativeWrapper },
+    { symbol: "USDC", category: stablecoin },
+    { symbol: "USD₮0", category: stablecoin },
+    { symbol: "USDS", category: stablecoin },
+    { symbol: "RLUSD", category: stablecoin },
+    { symbol: "wstETH", category: liquidStaking },
+    { symbol: "weETH", category: liquidStaking },
+    { symbol: "UNI", category: defi },
+  ],
+  [Chains.RobinhoodMainnet]: [
+    { symbol: "WETH", category: nativeWrapper },
+    { symbol: "USDG", category: stablecoin },
+    { symbol: "UNI", category: defi },
   ],
   [Chains.Sepolia]: [
     { symbol: "WETH", category: nativeWrapper },

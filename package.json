@@ -62,6 +62,16 @@
       "import": "./dist/tokens/bnb-mainnet.js",
       "require": "./dist/tokens/bnb-mainnet.cjs"
     },
+    "./tokens/unichain": {
+      "types": "./dist/tokens/unichain.d.ts",
+      "import": "./dist/tokens/unichain.js",
+      "require": "./dist/tokens/unichain.cjs"
+    },
+    "./tokens/robinhood": {
+      "types": "./dist/tokens/robinhood.d.ts",
+      "import": "./dist/tokens/robinhood.js",
+      "require": "./dist/tokens/robinhood.cjs"
+    },
     "./package.json": "./package.json"
   },
   "files": [

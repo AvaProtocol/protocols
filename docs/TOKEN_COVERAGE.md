@@ -13,6 +13,8 @@ Status: **present** (listed, canonical source recorded); **bridged** or **test t
 | Ethereum | 130 | 64 | 66 | 0 | 5 |
 | Base | 37 | 26 | 11 | 0 | 0 |
 | BNB Chain | 17 | 17 | 0 | 0 | 0 |
+| Unichain | 8 | 8 | 0 | 0 | 0 |
+| Robinhood Chain | 3 | 3 | 0 | 0 | 0 |
 | Sepolia | 7 | 6 | 1 | 0 | 0 |
 | Base Sepolia | 5 | 4 | 1 | 0 | 0 |
 
@@ -176,6 +178,31 @@ axlUSDC, BAL, BRETT, DEGEN, MORPHO, RSR, TOSHI, UNI, VIRTUAL, WELL, YFI
 | SolvBTC | present | `0x4aae823a6a0b376De6A78e74eCC5b079d38cBCf7` | [solv-finance/SolvBTC](https://github.com/solv-finance/SolvBTC/blob/main/deploy/SolvBTC/10099_export_SolvBTCInfos.js); also [pancakeswap/token-list](https://github.com/pancakeswap/token-list/blob/main/src/tokens/pancakeswap-extended.json) | 2026-10-28 |
 | sUSDe | present | `0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2` | [docs.ethena.fi](https://docs.ethena.fi/solution-design/key-addresses) | 2026-10-28 |
 | XVS | present | `0xcF6BB5389c92Bdda8a3747Ddb454cB7a64626C63` | [docs-v4.venus.io](https://docs-v4.venus.io/deployed-contracts/xvs-omnichain); also [bnb-chain/bcfusion](https://github.com/bnb-chain/bcfusion/blob/main/README.md), [pancakeswap/token-list](https://github.com/pancakeswap/token-list/blob/main/src/tokens/pancakeswap-extended.json) | 2026-10-28 |
+
+## Unichain (chain 130)
+
+### Baseline
+
+| Asset | Category | Status | Address | Sources | Verified |
+|---|---|---|---|---|---|
+| WETH | Native wrapper | present | `0x4200000000000000000000000000000000000006` | [developers.uniswap.org](https://developers.uniswap.org/docs/unichain/technical-information/contract-addresses), [developers.uniswap.org](https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments), [specs.optimism.io](https://specs.optimism.io/protocol/predeploys.html) | 2026-12-13 |
+| USDC | Stablecoin | present | `0x078D782b760474a361dDA0AF3839290b0EF57AD6` | [developers.circle.com](https://developers.circle.com/stablecoins/usdc-contract-addresses); also [developers.uniswap.org](https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments) | 2026-12-13 |
+| USD₮0 | Stablecoin | present; bridged (LayerZero OFT) | `0x9151434b16b9763660705744891fA906F660EcC5` | [docs.usdt0.to](https://docs.usdt0.to/technical-documentation/deployments) | 2026-12-13 |
+| USDS | Stablecoin | present; bridged (Sky OP token bridge (SkyLink)) | `0x7E10036Acc4B56d4dFCa3b77810356CE52313F9C` | [sky-ecosystem/spells-mainnet](https://github.com/sky-ecosystem/spells-mainnet/blob/master/archive/2025-05-29-DssSpell/DssSpell.sol); also [developers.uniswap.org](https://developers.uniswap.org/docs/unichain/technical-information/contract-addresses) | 2026-12-13 |
+| RLUSD | Stablecoin | present; bridged (Wormhole NTT) | `0x8d58C0C60B8D6b88Fa98B291a646dB34d0F98258` | [docs.ripple.com](https://docs.ripple.com/products/stablecoin/overview/token-addresses) | 2026-12-13 |
+| wstETH | Liquid staking | present; bridged (Lido token bridge) | `0xc02fE7317D4eb8753a02c35fe019786854A92001` | [docs.lido.fi](https://docs.lido.fi/deployed-contracts/) | 2026-12-13 |
+| weETH | Liquid staking | present; bridged (LayerZero OFT) | `0x7DCC39B4d1C53CB31e1aBc0e358b43987FEF80f7` | [etherfi-protocol/weETH-cross-chain](https://github.com/etherfi-protocol/weETH-cross-chain/blob/main/utils/L2Constants.sol) | 2026-12-13 |
+| UNI | DEX token | present; bridged (OP standard bridge) | `0x8f187aA05619a017077f5308904739877ce9eA21` | [developers.uniswap.org](https://developers.uniswap.org/docs/ecosystem/governance/uni); also [Uniswap/govkit](https://github.com/Uniswap/govkit/blob/main/src/types/Uniswap.sol) | 2026-12-13 |
+
+## Robinhood Chain (chain 4663)
+
+### Baseline
+
+| Asset | Category | Status | Address | Sources | Verified |
+|---|---|---|---|---|---|
+| WETH | Native wrapper | present | `0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73` | [docs.robinhood.com](https://docs.robinhood.com/chain/protocol-contracts/), [docs.robinhood.com](https://docs.robinhood.com/chain/contracts/) | 2026-12-13 |
+| USDG | Stablecoin | present | `0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168` | [docs.paxos.com](https://docs.paxos.com/guides/stablecoin/usdg/mainnet), [docs.robinhood.com](https://docs.robinhood.com/chain/contracts/) | 2026-12-13 |
+| UNI | DEX token | present; bridged (Arbitrum canonical gateway) | `0xF177d86a28b520e3E396E4F3B96cd8e72D7dabd8` | [Uniswap/govkit](https://github.com/Uniswap/govkit/blob/main/src/types/Uniswap.sol) | 2026-12-13 |
 
 ## Sepolia (chain 11155111)
 

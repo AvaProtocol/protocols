@@ -1,0 +1,103 @@
+[
+  {
+    "symbol": "RLUSD",
+    "address": "0x8d58C0C60B8D6b88Fa98B291a646dB34d0F98258",
+    "issuance": "bridged",
+    "issuer": "Ripple",
+    "bridge": "Wormhole NTT",
+    "sources": [
+      "https://docs.ripple.com/products/stablecoin/overview/token-addresses"
+    ],
+    "verifiedAt": "2026-12-13",
+    "notes": "Same proxy address Ripple lists for Base, INK, Optimism, Robinhood Chain and Unichain. Small supply (about 136 on 2026-12-13)."
+  },
+  {
+    "symbol": "UNI",
+    "address": "0x8f187aA05619a017077f5308904739877ce9eA21",
+    "issuance": "bridged",
+    "issuer": "Uniswap",
+    "bridge": "OP standard bridge",
+    "sources": [
+      "https://developers.uniswap.org/docs/ecosystem/governance/uni"
+    ],
+    "references": [
+      "https://github.com/Uniswap/govkit/blob/main/src/types/Uniswap.sol"
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "symbol": "USDC",
+    "address": "0x078D782b760474a361dDA0AF3839290b0EF57AD6",
+    "issuance": "native",
+    "issuer": "Circle",
+    "sources": [
+      "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+    ],
+    "references": [
+      "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments"
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "symbol": "USDS",
+    "address": "0x7E10036Acc4B56d4dFCa3b77810356CE52313F9C",
+    "issuance": "bridged",
+    "issuer": "Sky",
+    "bridge": "Sky OP token bridge (SkyLink)",
+    "sources": [
+      "https://github.com/sky-ecosystem/spells-mainnet/blob/master/archive/2025-05-29-DssSpell/DssSpell.sol"
+    ],
+    "references": [
+      "https://developers.uniswap.org/docs/unichain/technical-information/contract-addresses"
+    ],
+    "verifiedAt": "2026-12-13",
+    "notes": "L2_UNICHAIN_USDS in the 2025-05-29 spell. Small supply (about 179 on 2026-12-13)."
+  },
+  {
+    "symbol": "USD₮0",
+    "address": "0x9151434b16b9763660705744891fA906F660EcC5",
+    "issuance": "bridged",
+    "issuer": "USDT0 (Tether)",
+    "bridge": "LayerZero OFT",
+    "sources": [
+      "https://docs.usdt0.to/technical-documentation/deployments"
+    ],
+    "verifiedAt": "2026-12-13",
+    "notes": "OFT contract 0xc07bE8994D035631c36fb4a89C918CeFB2f03EC3. Key follows the on-chain symbol USD₮0, as Protocols.aaveV3.reserves does."
+  },
+  {
+    "symbol": "weETH",
+    "address": "0x7DCC39B4d1C53CB31e1aBc0e358b43987FEF80f7",
+    "issuance": "bridged",
+    "issuer": "ether.fi",
+    "bridge": "LayerZero OFT",
+    "sources": [
+      "https://github.com/etherfi-protocol/weETH-cross-chain/blob/main/utils/L2Constants.sol"
+    ],
+    "verifiedAt": "2026-12-13",
+    "notes": "UNICHAIN.L2_OFT. docs.ether.fi did not resolve on 2026-12-13."
+  },
+  {
+    "symbol": "WETH",
+    "address": "0x4200000000000000000000000000000000000006",
+    "issuance": "native",
+    "issuer": "OP Stack WETH9 predeploy",
+    "sources": [
+      "https://developers.uniswap.org/docs/unichain/technical-information/contract-addresses",
+      "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments",
+      "https://specs.optimism.io/protocol/predeploys.html"
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "symbol": "wstETH",
+    "address": "0xc02fE7317D4eb8753a02c35fe019786854A92001",
+    "issuance": "bridged",
+    "issuer": "Lido",
+    "bridge": "Lido token bridge",
+    "sources": [
+      "https://docs.lido.fi/deployed-contracts/"
+    ],
+    "verifiedAt": "2026-12-13"
+  }
+]

@@ -12,6 +12,8 @@ import * as Sepolia from "../src/tokens/sepolia";
 import * as Base from "../src/tokens/base";
 import * as BaseSepolia from "../src/tokens/base-sepolia";
 import * as BnbMainnet from "../src/tokens/bnb-mainnet";
+import * as Unichain from "../src/tokens/unichain";
+import * as Robinhood from "../src/tokens/robinhood";
 
 const ADDRESS_RE = /^0x[0-9a-fA-F]{40}$/;
 
@@ -21,6 +23,8 @@ const modules = [
   { name: "base", mod: Base, expectedChainId: Chains.BaseMainnet },
   { name: "base-sepolia", mod: BaseSepolia, expectedChainId: Chains.BaseSepolia },
   { name: "bnb-mainnet", mod: BnbMainnet, expectedChainId: Chains.BnbMainnet },
+  { name: "unichain", mod: Unichain, expectedChainId: Chains.UnichainMainnet },
+  { name: "robinhood", mod: Robinhood, expectedChainId: Chains.RobinhoodMainnet },
 ];
 
 describe("Per-chain token subpath modules", () => {

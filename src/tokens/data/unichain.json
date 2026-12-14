@@ -1,0 +1,58 @@
+[
+  {
+    "symbol": "RLUSD",
+    "address": "0x8d58C0C60B8D6b88Fa98B291a646dB34d0F98258",
+    "decimals": 18,
+    "name": "RLUSD",
+    "explorer": "https://uniscan.xyz/token/0x8d58C0C60B8D6b88Fa98B291a646dB34d0F98258"
+  },
+  {
+    "symbol": "UNI",
+    "address": "0x8f187aA05619a017077f5308904739877ce9eA21",
+    "decimals": 18,
+    "name": "Uniswap",
+    "explorer": "https://uniscan.xyz/token/0x8f187aA05619a017077f5308904739877ce9eA21"
+  },
+  {
+    "symbol": "USDC",
+    "address": "0x078D782b760474a361dDA0AF3839290b0EF57AD6",
+    "decimals": 6,
+    "name": "USDC",
+    "explorer": "https://uniscan.xyz/token/0x078D782b760474a361dDA0AF3839290b0EF57AD6"
+  },
+  {
+    "symbol": "USDS",
+    "address": "0x7E10036Acc4B56d4dFCa3b77810356CE52313F9C",
+    "decimals": 18,
+    "name": "USDS Stablecoin",
+    "explorer": "https://uniscan.xyz/token/0x7E10036Acc4B56d4dFCa3b77810356CE52313F9C"
+  },
+  {
+    "symbol": "USD₮0",
+    "address": "0x9151434b16b9763660705744891fA906F660EcC5",
+    "decimals": 6,
+    "name": "USD₮0",
+    "explorer": "https://uniscan.xyz/token/0x9151434b16b9763660705744891fA906F660EcC5"
+  },
+  {
+    "symbol": "weETH",
+    "address": "0x7DCC39B4d1C53CB31e1aBc0e358b43987FEF80f7",
+    "decimals": 18,
+    "name": "Wrapped eETH",
+    "explorer": "https://uniscan.xyz/token/0x7DCC39B4d1C53CB31e1aBc0e358b43987FEF80f7"
+  },
+  {
+    "symbol": "WETH",
+    "address": "0x4200000000000000000000000000000000000006",
+    "decimals": 18,
+    "name": "Wrapped Ether",
+    "explorer": "https://uniscan.xyz/token/0x4200000000000000000000000000000000000006"
+  },
+  {
+    "symbol": "wstETH",
+    "address": "0xc02fE7317D4eb8753a02c35fe019786854A92001",
+    "decimals": 18,
+    "name": "Wrapped liquid staked Ether 2.0",
+    "explorer": "https://uniscan.xyz/token/0xc02fE7317D4eb8753a02c35fe019786854A92001"
+  }
+]
