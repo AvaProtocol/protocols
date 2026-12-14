@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "USDC",
+    "address": "0x078D782b760474a361dDA0AF3839290b0EF57AD6",
+    "decimals": 6,
+    "name": "USDC",
+    "explorer": "https://uniscan.xyz/token/0x078D782b760474a361dDA0AF3839290b0EF57AD6"
+  },
+  {
+    "symbol": "WETH",
+    "address": "0x4200000000000000000000000000000000000006",
+    "decimals": 18,
+    "name": "Wrapped Ether",
+    "explorer": "https://uniscan.xyz/token/0x4200000000000000000000000000000000000006"
+  }
+]

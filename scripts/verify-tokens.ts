@@ -55,6 +55,8 @@ const CHAIN_TARGETS: readonly ChainTarget[] = [
   { chainId: Chains.EthereumMainnet, file: "ethereum.json", defaultRpc: "https://ethereum-rpc.publicnode.com" },
   { chainId: Chains.BaseMainnet, file: "base.json", defaultRpc: "https://base-rpc.publicnode.com" },
   { chainId: Chains.BnbMainnet, file: "bnb-mainnet.json", defaultRpc: "https://bsc-rpc.publicnode.com" },
+  { chainId: Chains.UnichainMainnet, file: "unichain.json", defaultRpc: "https://unichain-rpc.publicnode.com" },
+  { chainId: Chains.RobinhoodMainnet, file: "robinhood.json", defaultRpc: "https://robinhood-rpc.publicnode.com" },
   { chainId: Chains.Sepolia, file: "sepolia.json", defaultRpc: "https://ethereum-sepolia-rpc.publicnode.com" },
   { chainId: Chains.BaseSepolia, file: "base-sepolia.json", defaultRpc: "https://base-sepolia-rpc.publicnode.com" },
 ];

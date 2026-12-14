@@ -1,0 +1,26 @@
+[
+  {
+    "symbol": "USDC",
+    "address": "0x078D782b760474a361dDA0AF3839290b0EF57AD6",
+    "issuance": "native",
+    "issuer": "Circle",
+    "sources": [
+      "https://developers.circle.com/stablecoins/usdc-contract-addresses"
+    ],
+    "references": [
+      "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments"
+    ],
+    "verifiedAt": "2026-12-13"
+  },
+  {
+    "symbol": "WETH",
+    "address": "0x4200000000000000000000000000000000000006",
+    "issuance": "native",
+    "issuer": "OP Stack WETH9 predeploy",
+    "sources": [
+      "https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments",
+      "https://specs.optimism.io/protocol/predeploys.html"
+    ],
+    "verifiedAt": "2026-12-13"
+  }
+]

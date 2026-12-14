@@ -44,6 +44,8 @@ const CHAIN_FILE_NAMES: Readonly<Record<number, string>> = Object.freeze({
   [Chains.BaseMainnet]: "base",
   [Chains.BaseSepolia]: "base-sepolia",
   [Chains.BnbMainnet]: "bnb-mainnet",
+  [Chains.UnichainMainnet]: "unichain",
+  [Chains.RobinhoodMainnet]: "robinhood",
 });
 
 function buildSidecar(): Record<number, SidecarEntry[]> {

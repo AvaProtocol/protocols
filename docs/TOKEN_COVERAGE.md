@@ -13,6 +13,8 @@ Status: **present** (listed, canonical source recorded); **bridged** or **test t
 | Ethereum | 130 | 64 | 66 | 0 | 5 |
 | Base | 37 | 26 | 11 | 0 | 0 |
 | BNB Chain | 17 | 17 | 0 | 0 | 0 |
+| Unichain | 2 | 2 | 0 | 0 | 0 |
+| Robinhood Chain | 2 | 2 | 0 | 0 | 0 |
 | Sepolia | 7 | 6 | 1 | 0 | 0 |
 | Base Sepolia | 5 | 4 | 1 | 0 | 0 |
 
@@ -176,6 +178,24 @@ axlUSDC, BAL, BRETT, DEGEN, MORPHO, RSR, TOSHI, UNI, VIRTUAL, WELL, YFI
 | SolvBTC | present | `0x4aae823a6a0b376De6A78e74eCC5b079d38cBCf7` | [solv-finance/SolvBTC](https://github.com/solv-finance/SolvBTC/blob/main/deploy/SolvBTC/10099_export_SolvBTCInfos.js); also [pancakeswap/token-list](https://github.com/pancakeswap/token-list/blob/main/src/tokens/pancakeswap-extended.json) | 2026-10-28 |
 | sUSDe | present | `0x211Cc4DD073734dA055fbF44a2b4667d5E5fE5d2` | [docs.ethena.fi](https://docs.ethena.fi/solution-design/key-addresses) | 2026-10-28 |
 | XVS | present | `0xcF6BB5389c92Bdda8a3747Ddb454cB7a64626C63` | [docs-v4.venus.io](https://docs-v4.venus.io/deployed-contracts/xvs-omnichain); also [bnb-chain/bcfusion](https://github.com/bnb-chain/bcfusion/blob/main/README.md), [pancakeswap/token-list](https://github.com/pancakeswap/token-list/blob/main/src/tokens/pancakeswap-extended.json) | 2026-10-28 |
+
+## Unichain (chain 130)
+
+### Baseline
+
+| Asset | Category | Status | Address | Sources | Verified |
+|---|---|---|---|---|---|
+| WETH | Native wrapper | present | `0x4200000000000000000000000000000000000006` | [developers.uniswap.org](https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments), [specs.optimism.io](https://specs.optimism.io/protocol/predeploys.html) | 2026-12-13 |
+| USDC | Stablecoin | present | `0x078D782b760474a361dDA0AF3839290b0EF57AD6` | [developers.circle.com](https://developers.circle.com/stablecoins/usdc-contract-addresses); also [developers.uniswap.org](https://developers.uniswap.org/docs/protocols/v3/deployments/v3-unichain-deployments) | 2026-12-13 |
+
+## Robinhood Chain (chain 4663)
+
+### Baseline
+
+| Asset | Category | Status | Address | Sources | Verified |
+|---|---|---|---|---|---|
+| WETH | Native wrapper | present | `0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73` | [docs.robinhood.com](https://docs.robinhood.com/chain/contracts/) | 2026-12-13 |
+| USDG | Stablecoin | present | `0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168` | [docs.paxos.com](https://docs.paxos.com/guides/stablecoin/usdg/mainnet), [docs.robinhood.com](https://docs.robinhood.com/chain/contracts/) | 2026-12-13 |
 
 ## Sepolia (chain 11155111)
 

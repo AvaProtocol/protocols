@@ -17,6 +17,8 @@ export default defineConfig({
     "src/tokens/base.ts",
     "src/tokens/base-sepolia.ts",
     "src/tokens/bnb-mainnet.ts",
+    "src/tokens/unichain.ts",
+    "src/tokens/robinhood.ts",
   ],
   format: ["cjs", "esm"],
   target: "es2020",

@@ -43,6 +43,8 @@ export const CATALOG_CHAINS: readonly number[] = [
   Chains.EthereumMainnet,
   Chains.BaseMainnet,
   Chains.BnbMainnet,
+  Chains.UnichainMainnet,
+  Chains.RobinhoodMainnet,
   Chains.Sepolia,
   Chains.BaseSepolia,
 ];
@@ -51,6 +53,8 @@ export const CHAIN_LABEL: Readonly<Record<number, string>> = Object.freeze({
   [Chains.EthereumMainnet]: "Ethereum",
   [Chains.BaseMainnet]: "Base",
   [Chains.BnbMainnet]: "BNB Chain",
+  [Chains.UnichainMainnet]: "Unichain",
+  [Chains.RobinhoodMainnet]: "Robinhood Chain",
   [Chains.Sepolia]: "Sepolia",
   [Chains.BaseSepolia]: "Base Sepolia",
 });
@@ -112,6 +116,14 @@ export const EXPLICIT_BASELINE: Readonly<Record<number, readonly BaselineAsset[]
     { symbol: "wstETH", category: liquidStaking },
     { symbol: "slisBNB", category: liquidStaking },
     { symbol: "Cake", category: defi },
+  ],
+  [Chains.UnichainMainnet]: [
+    { symbol: "WETH", category: nativeWrapper },
+    { symbol: "USDC", category: stablecoin },
+  ],
+  [Chains.RobinhoodMainnet]: [
+    { symbol: "WETH", category: nativeWrapper },
+    { symbol: "USDG", category: stablecoin },
   ],
   [Chains.Sepolia]: [
     { symbol: "WETH", category: nativeWrapper },

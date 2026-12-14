@@ -8,7 +8,7 @@ The per-chain coverage matrix is generated: [TOKEN_COVERAGE.md](./TOKEN_COVERAGE
 
 "All common tokens" cannot be tested, so the catalog promises an explicit list instead. It lives in `scripts/token-catalog/coverage.ts`, and `tests/token-coverage.test.ts` fails when a target asset is neither listed nor recorded as a known gap.
 
-For each supported mainnet (Ethereum, Base, BNB Chain):
+For each supported mainnet (Ethereum, Base, BNB Chain, Unichain, Robinhood Chain):
 
 1. **Native wrapper** — the canonical wrapper of the native coin, the address `Protocols.wrapped.weth[chainId]` names (WETH, WBNB).
 2. **Fiat stablecoins** — USDC, EURC, USDT, DAI, USDS, USDe, PYUSD, RLUSD, USDG, FDUSD and USD1, on each chain where the issuer itself publishes an address. Where the widely used variant is bridged (Binance-Peg USDC/USDT on BNB Chain, bridged USDT on Base), the bridged variant is listed and labelled as such.
@@ -20,7 +20,7 @@ For testnets (Sepolia, Base Sepolia):
 
 6. **Verified test deployments only** — WETH, Circle's test USDC and EURC, and Chainlink's LINK. A mainnet asset does not imply a test token. Protocol faucet tokens (Aave's test USDC/DAI/WBTC…) collide with issuer test tokens by symbol and stay in their protocol module.
 
-Out of scope on purpose: native coins (ETH, BNB) — they are not ERC-20 contracts and consumers handle them separately; expiring tokens (Pendle PTs); assets whose issuer stopped issuing and that see no use (BUSD). Chains in `Chains` without a token file (Optimism, Arbitrum, Unichain, Polygon, Hyperliquid, Robinhood) carry protocol addresses only; adding one means a new data file, a provenance file, and a coverage target.
+Out of scope on purpose: native coins (ETH, BNB) — they are not ERC-20 contracts and consumers handle them separately; expiring tokens (Pendle PTs); assets whose issuer stopped issuing and that see no use (BUSD). Chains in `Chains` without a token file (Optimism, Arbitrum, Polygon, Hyperliquid) carry protocol addresses only; adding one means a new data file, a provenance file, and a coverage target.
 
 Assets outside the target may still be listed — the catalog also carries rows ported from Studio's earlier lists — but only the target is promised.
 
