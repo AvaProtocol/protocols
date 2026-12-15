@@ -243,7 +243,8 @@ dist/tokens/
 ├── base-sepolia.json   (chain 84532)
 ├── bnb-mainnet.json    (chain 56)
 ├── unichain.json       (chain 130)
-└── robinhood.json      (chain 4663)
+├── robinhood.json      (chain 4663)
+└── arbitrum.json       (chain 42161)
 ```
 
 Each file is a stable-sorted array of `{ id, name, symbol, decimals }` entries — the same schema the EigenLayer-AVS Go aggregator already consumes under `token_whitelist/*.json`, so a Go service can pick up the catalog without depending on the TS toolchain. `id` is the lowercased address (matching Go's read-side normalization). Metadata fields TS consumers use (`description`, `website`, `logoUrl`, `links`) are intentionally omitted; TS callers import the `Tokens` namespace from source instead.

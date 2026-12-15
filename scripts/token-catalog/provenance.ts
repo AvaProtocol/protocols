@@ -18,6 +18,7 @@ import base from "../../src/tokens/provenance/base.json" with { type: "json" };
 import bnbMainnet from "../../src/tokens/provenance/bnb-mainnet.json" with { type: "json" };
 import unichain from "../../src/tokens/provenance/unichain.json" with { type: "json" };
 import robinhood from "../../src/tokens/provenance/robinhood.json" with { type: "json" };
+import arbitrum from "../../src/tokens/provenance/arbitrum.json" with { type: "json" };
 import sepolia from "../../src/tokens/provenance/sepolia.json" with { type: "json" };
 import baseSepolia from "../../src/tokens/provenance/base-sepolia.json" with { type: "json" };
 import { Chains } from "../../src/chains";
@@ -60,6 +61,7 @@ export const PROVENANCE_BY_CHAIN: ReadonlyArray<readonly [number, readonly Token
   [Chains.BnbMainnet, bnbMainnet as readonly TokenProvenanceRow[]],
   [Chains.UnichainMainnet, unichain as readonly TokenProvenanceRow[]],
   [Chains.RobinhoodMainnet, robinhood as readonly TokenProvenanceRow[]],
+  [Chains.ArbitrumOne, arbitrum as readonly TokenProvenanceRow[]],
   [Chains.Sepolia, sepolia as readonly TokenProvenanceRow[]],
   [Chains.BaseSepolia, baseSepolia as readonly TokenProvenanceRow[]],
 ];

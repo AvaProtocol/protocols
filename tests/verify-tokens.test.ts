@@ -21,7 +21,7 @@ describe("parseCandidateRows()", () => {
 
   it("rejects a row on a chain without a catalog file, instead of skipping it", () => {
     // Before: `0 rows checked, 0 with errors`, exit 0.
-    expect(() => parseCandidateRows([{ ...RLUSD, chainId: Chains.ArbitrumOne }])).toThrow(/chainId 42161 is not a catalog chain/);
+    expect(() => parseCandidateRows([{ ...RLUSD, chainId: Chains.PolygonMainnet }])).toThrow(/chainId 137 is not a catalog chain/);
   });
 
   it("rejects a row without a chainId", () => {
@@ -34,7 +34,7 @@ describe("parseCandidateRows()", () => {
   });
 
   it("reports every bad row in mixed input, and checks none", () => {
-    const input = [WBNB, { ...RLUSD, chainId: Chains.ArbitrumOne }, { ...RLUSD, chainId: Chains.OptimismMainnet }];
+    const input = [WBNB, { ...RLUSD, chainId: Chains.PolygonMainnet }, { ...RLUSD, chainId: Chains.OptimismMainnet }];
     expect(() => parseCandidateRows(input)).toThrow(/2 problem\(s\), nothing checked:\n {2}row 1 .*\n {2}row 2 /);
   });
 

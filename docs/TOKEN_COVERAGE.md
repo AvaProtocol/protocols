@@ -15,6 +15,7 @@ Status: **present** (listed, canonical source recorded); **bridged** or **test t
 | BNB Chain | 17 | 17 | 0 | 0 | 0 |
 | Unichain | 8 | 8 | 0 | 0 | 0 |
 | Robinhood Chain | 3 | 3 | 0 | 0 | 0 |
+| Arbitrum | 26 | 26 | 0 | 2 | 0 |
 | Sepolia | 7 | 6 | 1 | 0 | 0 |
 | Base Sepolia | 5 | 4 | 1 | 0 | 0 |
 
@@ -203,6 +204,41 @@ axlUSDC, BAL, BRETT, DEGEN, MORPHO, RSR, TOSHI, UNI, VIRTUAL, WELL, YFI
 | WETH | Native wrapper | present | `0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73` | [docs.robinhood.com](https://docs.robinhood.com/chain/protocol-contracts/), [docs.robinhood.com](https://docs.robinhood.com/chain/contracts/) | 2026-12-13 |
 | USDG | Stablecoin | present | `0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168` | [docs.paxos.com](https://docs.paxos.com/guides/stablecoin/usdg/mainnet), [docs.robinhood.com](https://docs.robinhood.com/chain/contracts/) | 2026-12-13 |
 | UNI | DEX token | present; bridged (Arbitrum canonical gateway) | `0xF177d86a28b520e3E396E4F3B96cd8e72D7dabd8` | [Uniswap/govkit](https://github.com/Uniswap/govkit/blob/main/src/types/Uniswap.sol) | 2026-12-13 |
+
+## Arbitrum (chain 42161)
+
+### Baseline
+
+| Asset | Category | Status | Address | Sources | Verified |
+|---|---|---|---|---|---|
+| WETH | Native wrapper | present | `0x82aF49447D8a07e3bd95BD0d56f35241523fBab1` | [docs.arbitrum.io](https://docs.arbitrum.io/build-decentralized-apps/reference/contract-addresses); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| USDC | Stablecoin | present | `0xaf88d065e77c8cC2239327C5EDb3A432268e5831` | [developers.circle.com](https://developers.circle.com/stablecoins/usdc-contract-addresses); also [docs.arbitrum.io](https://docs.arbitrum.io/arbitrum-bridge/usdc-arbitrum-one), [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| USD₮0 | Stablecoin | present; bridged (LayerZero OFT) | `0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9` | [docs.usdt0.to](https://docs.usdt0.to/technical-documentation/deployments); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| DAI | Stablecoin | present; bridged (Maker Arbitrum DAI gateway) | `0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1` | [makerdao/arbitrum-dai-bridge](https://github.com/makerdao/arbitrum-dai-bridge/blob/master/README.md); also [chainlog.sky.money](https://chainlog.sky.money/api/mainnet/active.json), [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| USDS | Stablecoin | present; bridged (Sky Arbitrum token bridge) | `0x6491c05A82219b8D1479057361ff1654749b876b` | [sky-ecosystem/spells-mainnet](https://github.com/sky-ecosystem/spells-mainnet/blob/master/src/test/addresses_arbitrum.sol) | 2026-12-14 |
+| USDe | Stablecoin | present; bridged (LayerZero OFT) | `0x5d3a1Ff2b6BAb83b63cd9AD0787074081a52ef34` | [docs.ethena.fi](https://docs.ethena.fi/solution-design/key-addresses) | 2026-12-14 |
+| PYUSD | Stablecoin | present | `0x46850aD61C2B7d64d08c9C754F45254596696984` | [docs.paxos.com](https://docs.paxos.com/guides/stablecoin/pyusd/mainnet) | 2026-12-14 |
+| USDG | Stablecoin | present | `0x004B506865409877C9fA29bfb1ebA929984B9bbC` | [docs.paxos.com](https://docs.paxos.com/guides/stablecoin/usdg/mainnet) | 2026-12-14 |
+| FDUSD | Stablecoin | present | `0x93C9932E4afa59201F0B5E63f7d816516F1669fE` | [firstdigitallabs.com](https://www.firstdigitallabs.com/fdusd); also [web.archive.org](https://web.archive.org/web/20260417165942/https://www.firstdigitallabs.com/fdusd) | 2026-12-14 |
+| cbBTC | BTC | present | `0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf` | [coinbase.com](https://www.coinbase.com/cbbtc); also [web.archive.org](https://web.archive.org/web/20260430135831/https://www.coinbase.com/cbbtc) | 2026-12-14 |
+| tBTC | BTC | present; bridged (Wormhole (Threshold ArbitrumWormholeGateway)) | `0x6c84a8f1c29108F47a79964b5Fe888D4f4D0dE40` | [docs.threshold.network](https://docs.threshold.network/contract-addresses/tbtc); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| wstETH | Liquid staking | present; bridged (Lido Arbitrum token gateway) | `0x5979D7b546E38E414F7E9822514be443A4800529` | [docs.lido.fi](https://docs.lido.fi/deployed-contracts/); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| rETH | Liquid staking | present; bridged (Arbitrum standard gateway) | `0xEC70Dcb4A1EFa46b8F2D97C310C9c4790ba5ffA8` | [rocket-pool/docs.rocketpool.net](https://github.com/rocket-pool/docs.rocketpool.net/blob/main/docs/en/protocol/contracts-integrations.md); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| cbETH | Liquid staking | present; bridged (Arbitrum standard gateway) | `0x1DEBd73E752bEaF79865Fd6446b0c970EaE7732f` | [coinbase.com](https://www.coinbase.com/cbeth); also [web.archive.org](https://web.archive.org/web/20251113104228/https://www.coinbase.com/cbeth) | 2026-12-14 |
+| weETH | Liquid staking | present; bridged (Arbitrum standard gateway) | `0x35751007a407ca6FEFfE80b3cB397736D2cf4dbe` | [etherfi.gitbook.io](https://etherfi.gitbook.io/etherfi/contracts-and-integrations/deployed-contracts); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| UNI | DEX token | present; bridged (Arbitrum standard gateway) | `0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0` | [developers.uniswap.org](https://developers.uniswap.org/docs/ecosystem/governance/uni) | 2026-12-14 |
+| AAVE | Aave Core reserve | present; bridged (Arbitrum standard gateway) | `0xba5DdD1f9d7F570dc94a51479a000E3BCE967196` | [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| ARB | Aave Core reserve | present | `0x912CE59144191C1204E64559FE8253a0e49E6548` | [docs.arbitrum.foundation](https://docs.arbitrum.foundation/deployment-addresses); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| EURS | Aave Core reserve | **missing** — Frozen Aave reserve (LTV 0) at 0xD22a…b68B. No STASIS page found that lists it (stasis.net/transparency does not), and Arbitrum's standard gateway maps L1 EURS to a different token (0x5d8C…aDf3). | — | — | — |
+| ezETH | Aave Core reserve | present; bridged (Renzo xERC20 (Connext)) | `0x2416092f143378750bb29b79eD961ab195CcEea5` | [docs.renzoprotocol.com](https://docs.renzoprotocol.com/docs/contracts/layer-2s/arbitrum); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| FRAX | Aave Core reserve | present; bridged (Frax CrossChainCanonical) | `0x17FC002b466eEc40DaE837Fc4bE5c67993ddBd6F` | [docs.frax.finance](https://docs.frax.finance/smart-contracts/frax); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| GHO | Aave Core reserve | present | `0x7dfF72693f6A4149b17e7C6314655f6A9F7c8B33` | [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/GhoArbitrum.sol), [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| LINK | Aave Core reserve | present; bridged (Arbitrum standard gateway) | `0xf97f4df75117a78c1A5a0DBb814Af92458539FB4` | [docs.chain.link](https://docs.chain.link/resources/link-token-contracts); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| LUSD | Aave Core reserve | present; bridged (Arbitrum standard gateway) | `0x93b346b6BC2548dA6A1E7d98E9a421B42541425b` | [docs.liquity.org](https://docs.liquity.org/liquity-v1/documentation/resources); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| MAI | Aave Core reserve | **missing** — Frozen Aave reserve (LTV 0) at 0x3F56…Ea0d. docs.mai.finance has no address page; only Aave's address book and third-party listings carry it. | — | — | — |
+| rsETH | Aave Core reserve | present; bridged (LayerZero OFT) | `0x4186BFC76E2E237523CBC30FD220FE055156b41F` | [Kelp-DAO/LRT-rsETH](https://github.com/Kelp-DAO/LRT-rsETH/blob/main/README.md); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| USDC.e | Aave Core reserve | present; bridged (Arbitrum custom gateway); legacy | `0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8` | [docs.arbitrum.io](https://docs.arbitrum.io/arbitrum-bridge/usdc-arbitrum-one); also [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
+| WBTC | Aave Core reserve | present; bridged (Arbitrum standard gateway) | `0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f` | [bgd-labs/aave-address-book](https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Arbitrum.sol) | 2026-12-14 |
 
 ## Sepolia (chain 11155111)
 
