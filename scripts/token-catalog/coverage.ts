@@ -45,6 +45,7 @@ export const CATALOG_CHAINS: readonly number[] = [
   Chains.BnbMainnet,
   Chains.UnichainMainnet,
   Chains.RobinhoodMainnet,
+  Chains.ArbitrumOne,
   Chains.Sepolia,
   Chains.BaseSepolia,
 ];
@@ -55,6 +56,7 @@ export const CHAIN_LABEL: Readonly<Record<number, string>> = Object.freeze({
   [Chains.BnbMainnet]: "BNB Chain",
   [Chains.UnichainMainnet]: "Unichain",
   [Chains.RobinhoodMainnet]: "Robinhood Chain",
+  [Chains.ArbitrumOne]: "Arbitrum",
   [Chains.Sepolia]: "Sepolia",
   [Chains.BaseSepolia]: "Base Sepolia",
 });
@@ -132,6 +134,24 @@ export const EXPLICIT_BASELINE: Readonly<Record<number, readonly BaselineAsset[]
     { symbol: "USDG", category: stablecoin },
     { symbol: "UNI", category: defi },
   ],
+  [Chains.ArbitrumOne]: [
+    { symbol: "WETH", category: nativeWrapper },
+    { symbol: "USDC", category: stablecoin },
+    { symbol: "USD₮0", category: stablecoin },
+    { symbol: "DAI", category: stablecoin },
+    { symbol: "USDS", category: stablecoin },
+    { symbol: "USDe", category: stablecoin },
+    { symbol: "PYUSD", category: stablecoin },
+    { symbol: "USDG", category: stablecoin },
+    { symbol: "FDUSD", category: stablecoin },
+    { symbol: "cbBTC", category: bitcoin },
+    { symbol: "tBTC", category: bitcoin },
+    { symbol: "wstETH", category: liquidStaking },
+    { symbol: "rETH", category: liquidStaking },
+    { symbol: "cbETH", category: liquidStaking },
+    { symbol: "weETH", category: liquidStaking },
+    { symbol: "UNI", category: defi },
+  ],
   [Chains.Sepolia]: [
     { symbol: "WETH", category: nativeWrapper },
     { symbol: "USDC", category: testToken },
@@ -168,7 +188,19 @@ export interface KnownGap {
  * Baseline assets the catalog does not list yet. The test fails when a
  * listed gap is filled, so this list stays current.
  */
-export const KNOWN_GAPS: readonly KnownGap[] = [];
+export const KNOWN_GAPS: readonly KnownGap[] = [
+  {
+    chainId: Chains.ArbitrumOne,
+    symbol: "EURS",
+    reason:
+      "Frozen Aave reserve (LTV 0) at 0xD22a…b68B. No STASIS page found that lists it (stasis.net/transparency does not), and Arbitrum's standard gateway maps L1 EURS to a different token (0x5d8C…aDf3).",
+  },
+  {
+    chainId: Chains.ArbitrumOne,
+    symbol: "MAI",
+    reason: "Frozen Aave reserve (LTV 0) at 0x3F56…Ea0d. docs.mai.finance has no address page; only Aave's address book and third-party listings carry it.",
+  },
+];
 
 /**
  * Catalog rows that predate provenance tracking and have no provenance row

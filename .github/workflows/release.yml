@@ -68,6 +68,7 @@ jobs:
           RPC_URL_56: ${{ secrets.BNB_RPC }}
           RPC_URL_130: ${{ secrets.UNICHAIN_RPC }}
           RPC_URL_4663: ${{ secrets.ROBINHOOD_RPC }}
+          RPC_URL_42161: ${{ secrets.ARBITRUM_RPC }}
           RPC_URL_11155111: ${{ secrets.SEPOLIA_RPC }}
           RPC_URL_84532: ${{ secrets.BASE_SEPOLIA_RPC }}
 

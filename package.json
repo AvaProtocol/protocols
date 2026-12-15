@@ -72,6 +72,11 @@
       "import": "./dist/tokens/robinhood.js",
       "require": "./dist/tokens/robinhood.cjs"
     },
+    "./tokens/arbitrum": {
+      "types": "./dist/tokens/arbitrum.d.ts",
+      "import": "./dist/tokens/arbitrum.js",
+      "require": "./dist/tokens/arbitrum.cjs"
+    },
     "./package.json": "./package.json"
   },
   "files": [

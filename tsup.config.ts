@@ -19,6 +19,7 @@ export default defineConfig({
     "src/tokens/bnb-mainnet.ts",
     "src/tokens/unichain.ts",
     "src/tokens/robinhood.ts",
+    "src/tokens/arbitrum.ts",
   ],
   format: ["cjs", "esm"],
   target: "es2020",

@@ -47,6 +47,7 @@ import * as baseSepolia from "./base-sepolia";
 import * as bnbMainnet from "./bnb-mainnet";
 import * as unichain from "./unichain";
 import * as robinhood from "./robinhood";
+import * as arbitrum from "./arbitrum";
 
 export { TOKEN_TRANSFER_CONSTRAINT } from "./types";
 export type { TokenByChain, TokenChainEntry, TokenLinks, TokenTransferConstraint } from "./types";
@@ -65,6 +66,7 @@ const PER_CHAIN: ReadonlyArray<readonly [number, Readonly<Record<string, TokenCh
     [bnbMainnet.chainId, bnbMainnet.tokens],
     [unichain.chainId, unichain.tokens],
     [robinhood.chainId, robinhood.tokens],
+    [arbitrum.chainId, arbitrum.tokens],
   ]);
 
 /**
